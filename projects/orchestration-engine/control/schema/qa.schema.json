@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "orchestration-engine/qa",
+  "title": "QA evidence record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "projectId",
+    "taskId",
+    "at",
+    "actor",
+    "outcome",
+    "authoringInvocationId",
+    "qaInvocationId",
+    "verificationMethod"
+  ],
+  "properties": {
+    "projectId": {"type": "string", "minLength": 1},
+    "taskId": {"type": "string", "minLength": 1},
+    "at": {"type": "string", "minLength": 1},
+    "actor": {"type": "string", "minLength": 1},
+    "outcome": {"type": "string", "enum": ["PASS", "FAIL"]},
+    "authoringInvocationId": {"type": "string", "minLength": 1},
+    "qaInvocationId": {"type": "string", "minLength": 1},
+    "verificationMethod": {"type": "string", "minLength": 1}
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "projectId": "orchestration-engine",
+  "taskId": "task-b",
+  "intakeId": "intake-1",
+  "objective": "Started too early",
+  "scope": "control records",
+  "exclusions": "none",
+  "owner": "main-agent",
+  "dependsOn": ["task-a"],
+  "requiredPredecessorStatus": "VERIFIED",
+  "allowedPaths": ["projects/orchestration-engine/docs/"],
+  "acceptance": "The follow-up is stored",
+  "verificationMethod": "run checker",
+  "status": "IN_PROGRESS",
+  "maxAttempts": 3,
+  "transitions": [
+    {"from": null, "to": "PENDING", "at": "2026-11-28T15:04:00+07:00", "actor": "main-agent", "taskId": "task-b", "reason": "created", "outcome": "created"},
+    {"from": "PENDING", "to": "IN_PROGRESS", "at": "2026-11-28T15:05:00+07:00", "actor": "main-agent", "taskId": "task-b", "reason": "start", "outcome": "started"}
+  ],
+  "attempts": [
+    {"index": 1, "at": "2026-11-28T15:05:00+07:00", "actor": "main-agent", "taskId": "task-b", "outcome": "running", "actionClass": "local"}
+  ],
+  "contractVersions": [
+    {
+      "at": "2026-11-28T15:04:00+07:00",
+      "actor": "main-agent",
+      "taskId": "task-b",
+      "outcome": "contract",
+      "objective": "Started too early",
+      "scope": "control records",
+      "exclusions": "none",
+      "dependsOn": ["task-a"],
+      "requiredPredecessorStatus": "VERIFIED",
+      "allowedPaths": ["projects/orchestration-engine/docs/"],
+      "acceptance": "The follow-up is stored",
+      "verificationMethod": "run checker"
+    }
+  ]
+}

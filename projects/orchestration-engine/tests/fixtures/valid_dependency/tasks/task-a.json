@@ -1,0 +1,42 @@
+{
+  "projectId": "orchestration-engine",
+  "taskId": "task-a",
+  "intakeId": "intake-1",
+  "objective": "Record a local fact",
+  "scope": "control records",
+  "exclusions": "none",
+  "owner": "main-agent",
+  "dependsOn": [],
+  "requiredPredecessorStatus": "VERIFIED",
+  "allowedPaths": ["projects/orchestration-engine/notes/"],
+  "acceptance": "The record is stored",
+  "verificationMethod": "run checker",
+  "status": "VERIFIED",
+  "reviewId": "review-a",
+  "maxAttempts": 3,
+  "transitions": [
+    {"from": null, "to": "PENDING", "at": "2026-11-28T15:00:00+07:00", "actor": "main-agent", "taskId": "task-a", "reason": "created", "outcome": "created"},
+    {"from": "PENDING", "to": "IN_PROGRESS", "at": "2026-11-28T15:01:00+07:00", "actor": "main-agent", "taskId": "task-a", "reason": "start", "outcome": "started"},
+    {"from": "IN_PROGRESS", "to": "IMPLEMENTED", "at": "2026-11-28T15:02:00+07:00", "actor": "main-agent", "taskId": "task-a", "reason": "reviewed", "outcome": "implemented"},
+    {"from": "IMPLEMENTED", "to": "VERIFIED", "at": "2026-11-28T15:03:00+07:00", "actor": "quality-director", "taskId": "task-a", "reason": "qa-pass", "outcome": "verified"}
+  ],
+  "attempts": [
+    {"index": 1, "at": "2026-11-28T15:01:00+07:00", "actor": "main-agent", "taskId": "task-a", "outcome": "done", "actionClass": "local"}
+  ],
+  "contractVersions": [
+    {
+      "at": "2026-11-28T15:00:00+07:00",
+      "actor": "main-agent",
+      "taskId": "task-a",
+      "outcome": "contract",
+      "objective": "Record a local fact",
+      "scope": "control records",
+      "exclusions": "none",
+      "dependsOn": [],
+      "requiredPredecessorStatus": "VERIFIED",
+      "allowedPaths": ["projects/orchestration-engine/notes/"],
+      "acceptance": "The record is stored",
+      "verificationMethod": "run checker"
+    }
+  ]
+}

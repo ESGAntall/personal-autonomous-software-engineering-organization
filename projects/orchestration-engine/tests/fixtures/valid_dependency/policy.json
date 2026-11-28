@@ -1,0 +1,5 @@
+{
+  "recordType": "policy",
+  "projectId": "orchestration-engine",
+  "maxAttempts": 3
+}

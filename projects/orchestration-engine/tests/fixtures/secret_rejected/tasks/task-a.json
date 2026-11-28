@@ -1,0 +1,46 @@
+{
+  "projectId": "orchestration-engine",
+  "taskId": "task-a",
+  "intakeId": "intake-1",
+  "objective": "Contains a fake key",
+  "scope": "control records",
+  "exclusions": "none",
+  "owner": "main-agent",
+  "dependsOn": [],
+  "requiredPredecessorStatus": "VERIFIED",
+  "allowedPaths": ["projects/orchestration-engine/notes/"],
+  "acceptance": "The record is stored",
+  "verificationMethod": "run checker",
+  "status": "PENDING",
+  "maxAttempts": 3,
+  "transitions": [
+    {"from": null, "to": "PENDING", "at": "2026-11-28T15:00:00+07:00", "actor": "main-agent", "taskId": "task-a", "reason": "created", "outcome": "created"}
+  ],
+  "attempts": [
+    {
+      "index": 1,
+      "at": "2026-11-28T15:01:00+07:00",
+      "actor": "main-agent",
+      "taskId": "task-a",
+      "outcome": "rejected",
+      "actionClass": "local",
+      "cause": "-----BEGIN RSA PRIVATE KEY-----\nFAKE-NOT-A-REAL-KEY\n-----END RSA PRIVATE KEY-----"
+    }
+  ],
+  "contractVersions": [
+    {
+      "at": "2026-11-28T15:00:00+07:00",
+      "actor": "main-agent",
+      "taskId": "task-a",
+      "outcome": "contract",
+      "objective": "Contains a fake key",
+      "scope": "control records",
+      "exclusions": "none",
+      "dependsOn": [],
+      "requiredPredecessorStatus": "VERIFIED",
+      "allowedPaths": ["projects/orchestration-engine/notes/"],
+      "acceptance": "The record is stored",
+      "verificationMethod": "run checker"
+    }
+  ]
+}

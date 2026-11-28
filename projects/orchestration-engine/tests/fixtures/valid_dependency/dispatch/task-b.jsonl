@@ -1,0 +1,1 @@
+{"projectId": "orchestration-engine", "taskId": "task-b", "at": "2026-11-28T15:05:00+07:00", "actor": "main-agent", "outcome": "assigned", "invoked": true, "invocationId": "fixture-only-not-a-runtime-invocation"}

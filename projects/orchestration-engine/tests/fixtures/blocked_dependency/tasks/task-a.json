@@ -1,0 +1,36 @@
+{
+  "projectId": "orchestration-engine",
+  "taskId": "task-a",
+  "intakeId": "intake-1",
+  "objective": "Still pending",
+  "scope": "control records",
+  "exclusions": "none",
+  "owner": "main-agent",
+  "dependsOn": [],
+  "requiredPredecessorStatus": "VERIFIED",
+  "allowedPaths": ["projects/orchestration-engine/notes/"],
+  "acceptance": "The record is stored",
+  "verificationMethod": "run checker",
+  "status": "PENDING",
+  "maxAttempts": 3,
+  "transitions": [
+    {"from": null, "to": "PENDING", "at": "2026-11-28T15:00:00+07:00", "actor": "main-agent", "taskId": "task-a", "reason": "created", "outcome": "created"}
+  ],
+  "attempts": [],
+  "contractVersions": [
+    {
+      "at": "2026-11-28T15:00:00+07:00",
+      "actor": "main-agent",
+      "taskId": "task-a",
+      "outcome": "contract",
+      "objective": "Still pending",
+      "scope": "control records",
+      "exclusions": "none",
+      "dependsOn": [],
+      "requiredPredecessorStatus": "VERIFIED",
+      "allowedPaths": ["projects/orchestration-engine/notes/"],
+      "acceptance": "The record is stored",
+      "verificationMethod": "run checker"
+    }
+  ]
+}

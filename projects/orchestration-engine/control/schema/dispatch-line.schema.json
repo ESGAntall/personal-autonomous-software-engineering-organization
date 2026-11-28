@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "orchestration-engine/dispatch-line",
+  "title": "Dispatch jsonl line",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["projectId", "taskId", "at", "actor", "outcome", "invoked", "invocationId"],
+  "properties": {
+    "projectId": {"type": "string", "minLength": 1},
+    "taskId": {"type": "string", "minLength": 1},
+    "at": {"type": "string", "minLength": 1},
+    "actor": {"type": "string", "minLength": 1},
+    "outcome": {"type": "string", "minLength": 1},
+    "invoked": {"type": "boolean"},
+    "invocationId": {"type": ["string", "null"]}
+  }
+}

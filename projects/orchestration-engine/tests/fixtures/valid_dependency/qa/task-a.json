@@ -1,0 +1,10 @@
+{
+  "projectId": "orchestration-engine",
+  "taskId": "task-a",
+  "at": "2026-11-28T15:03:00+07:00",
+  "actor": "quality-director",
+  "outcome": "PASS",
+  "authoringInvocationId": "fixture-authoring-not-runtime",
+  "qaInvocationId": "fixture-qa-not-runtime",
+  "verificationMethod": "run checker"
+}
