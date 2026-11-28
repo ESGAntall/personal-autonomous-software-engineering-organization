@@ -1,0 +1,30 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+credentials.yaml
+credentials.yml
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+coverage/
+
+# Cache and temporary artifacts
+.cache/
+tmp/
+temp/
+*.log
+*.tmp
+__pycache__/
+.pytest_cache/

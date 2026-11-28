@@ -1,0 +1,40 @@
+---
+description: Project lifecycle, task orchestration, and execution rules.
+alwaysApply: true
+---
+
+# Project Execution Protocol
+
+Follow `organization/operating-model/lifecycle.md` and the active project's brief.
+
+## Lifecycle
+
+Intake → Discovery → Product Definition → UX/UI → Architecture → Planning → Development → Integration
+→ QA → Stabilization → Release → Production Validation → Maintenance.
+
+Stages may loop when evidence shows a defect, changed requirement, or invalid assumption. Do not skip a
+gate merely to appear fast. For small maintenance tasks, use a proportionate path while preserving
+necessary quality checks.
+
+## Task records
+
+Every material task must have:
+- unique ID and objective;
+- scope and exclusions;
+- dependencies;
+- owner (Main Agent or named specialist);
+- permitted file boundaries;
+- acceptance criteria;
+- verification method;
+- status: `PENDING`, `IN_PROGRESS`, `BLOCKED`, `IMPLEMENTED`, `VERIFIED`, `ACCEPTED`.
+
+## Risk-based execution
+
+Classify work by impact and reversibility. Plan substantial work before editing. Routine work inside the
+authorized workspace may proceed autonomously. Approval is required only where the authorization policy
+requires it—not merely because a task is large.
+
+## Completion
+
+A task is not `VERIFIED` until its verification method has been executed and evidence recorded.
+A feature is not `ACCEPTED` until acceptance criteria are satisfied. Report known limitations honestly.

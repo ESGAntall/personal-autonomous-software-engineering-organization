@@ -1,0 +1,26 @@
+---
+description: Durable memory, session handoff, and evidence recording requirements.
+alwaysApply: true
+---
+
+# Memory and Evidence Rules
+
+Use the active project's `PROJECT_STATE.md` as the current execution index, not as a substitute for
+source-code inspection.
+
+Maintain:
+- `CLIENT_BRIEF.md`: original Client goals, constraints, non-negotiables.
+- `PROJECT_STATE.md`: concise current state and next actions.
+- `SESSION_HANDOFF.md`: fresh-session resume instructions.
+- `DECISION_LOG.md`: durable material decisions, rationale, alternatives, consequences.
+- `WORK_LOG.md`: chronological changes and verification evidence.
+- `RISKS_AND_ISSUES.md`: active risks, blockers, defects, and mitigations.
+
+When updating memory:
+1. Preserve history where appropriate; append rather than silently erase decisions.
+2. Mark each statement as Client Input, Verified Fact, Assumption, Decision, or Recommendation where
+   ambiguity could matter.
+3. Include dates and commit references when available.
+4. Never claim tests passed without command/output evidence.
+5. Keep handoff concise and actionable; link to detailed records.
+6. Do not store secrets or unnecessary personal information.
